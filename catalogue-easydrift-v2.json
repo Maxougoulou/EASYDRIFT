@@ -1,0 +1,109 @@
+{
+  "version": "v3.0",
+  "items": [
+  
+    { "segment":"Citadine","make":"Renault","model":"Clio 2 Essence","years":"1998-2012","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"195/45 R16","brand":"NANKANG","model":"AS-1"}},
+    { "segment":"Citadine","make":"Renault","model":"Clio Campus","years":"2006-2012","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"195/45 R16","brand":"NANKANG","model":"AS-1"}},
+    { "segment":"Polyvalente","make":"Renault","model":"Clio 3 (hors RS)","years":"2005-2012","setup":{"ring":"DTS60 (200x600)","wheel_in":16,"tire":"205/45 R16","brand":"NANKANG","model":"NS-20","note":"Centre de plage DTS60."}},
+    { "segment":"Polyvalente","make":"Renault","model":"Clio 4 Essence (hors RS)","years":"2012-2019","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/40 R17","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Polyvalente","make":"Renault","model":"Clio 5 Essence","years":"2019-","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/45 R17","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"Citadine","make":"Peugeot","model":"206 Essence","years":"1998-2010","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"195/45 R16","brand":"NANKANG","model":"AS-1"}},
+    { "segment":"Polyvalente","make":"Peugeot","model":"207 Essence","years":"2006-2014","setup":{"ring":"DTS60 (200x600)","wheel_in":16,"tire":"205/45 R16","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Polyvalente","make":"Peugeot","model":"208 I (hors GTi)","years":"2012-2019","setup":{"ring":"DTS60 (200x600)","wheel_in":16,"tire":"205/45 R16","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Polyvalente","make":"Peugeot","model":"208 II (hors e-208)","years":"2019-","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/40 R17","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"Citadine","make":"Citroën","model":"C1","years":"2005-","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"205/40 R16","brand":"NANKANG","model":"AS-1","note":"Citadine légère, 16\" pour rigidité propre."}},
+    { "segment":"Polyvalente","make":"Citroën","model":"C3 II","years":"2009-2016","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"195/55 R16","brand":"NANKANG","model":"AS-1"}},
+    { "segment":"Polyvalente","make":"Citroën","model":"C3 III","years":"2016-","setup":{"ring":"DTS60 (200x600)","wheel_in":16,"tire":"205/50 R16","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"Citadine","make":"Toyota","model":"Yaris II","years":"2005-2011","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"195/50 R16","brand":"NANKANG","model":"AS-1"}},
+    { "segment":"Citadine","make":"Toyota","model":"Yaris III","years":"2011-2019","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"195/50 R16","brand":"NANKANG","model":"AS-1"}},
+
+    { "segment":"Polyvalente","make":"Ford","model":"Fiesta MK7 Essence","years":"2008-2017","setup":{"ring":"DTS60 (200x600)","wheel_in":16,"tire":"195/50 R16","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Polyvalente","make":"Ford","model":"Fiesta MK8 Essence","years":"2018-","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/45 R17","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"Polyvalente","make":"Volkswagen","model":"Polo 6R","years":"2009-2017","setup":{"ring":"DTS60 (200x600)","wheel_in":16,"tire":"205/45 R16","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Polyvalente","make":"Volkswagen","model":"Polo AW","years":"2017-","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/45 R17","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"Polyvalente","make":"SEAT","model":"Ibiza 6J","years":"2008-2017","setup":{"ring":"DTS60 (200x600)","wheel_in":16,"tire":"205/45 R16","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Polyvalente","make":"SEAT","model":"Ibiza 6F","years":"2017-","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/45 R17","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"Polyvalente","make":"Opel","model":"Corsa D","years":"2006-2014","setup":{"ring":"DTS60 (200x600)","wheel_in":16,"tire":"205/45 R16","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Polyvalente","make":"Opel","model":"Corsa E","years":"2014-2019","setup":{"ring":"DTS60 (200x600)","wheel_in":16,"tire":"205/45 R16","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"Citadine","make":"Renault","model":"Twingo 3","years":"2014-","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"195/45 R16","brand":"NANKANG","model":"AS-1"}},
+    { "segment":"Citadine","make":"Suzuki","model":"Swift (Essence)","years":"2010-2017","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"195/50 R16","brand":"NANKANG","model":"AS-1"}},
+
+   
+    { "segment":"RS","make":"Renault","model":"Clio 3 RS 197/200","years":"2006-2012","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20","note":"Freins OK en 18\"."}},
+    { "segment":"RS","make":"Renault","model":"Clio 4 RS","years":"2013-2019","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"RS","make":"Renault","model":"Mégane 2 RS","years":"2004-2009","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"RS","make":"Renault","model":"Mégane 3 RS Trophy","years":"2011-2016","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"RS","make":"Renault","model":"Mégane 4 RS","years":"2018-2023","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"GTi","make":"Peugeot","model":"206 RC","years":"2003-2006","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/45 R17","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"RC","make":"Peugeot","model":"207 RC","years":"2007-2011","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"205/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"GTi","make":"Peugeot","model":"208 GTi 200","years":"2013-2018","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"205/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"GTI","make":"Peugeot","model":"308 GTi","years":"2015-2020","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"215/35 R18","brand":"NANKANG","model":"NS-20","note":"Setup validé terrain."}},
+
+    { "segment":"GTI","make":"Volkswagen","model":"Golf 6 GTI","years":"2009-2013","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"GTI","make":"Volkswagen","model":"Golf 7 GTI","years":"2013-2020","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"R","make":"Volkswagen","model":"Golf 7 R","years":"2014-2020","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20","note":"AWD compact → 225/40R18."}},
+
+    { "segment":"S3","make":"Audi","model":"S3 8V","years":"2013-2020","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"RS","make":"Audi","model":"RS3 8V (non wide)","years":"2015-2017","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20","note":"Reste agile, on évite 235/19."}},
+    { "segment":"Cupra","make":"SEAT","model":"Leon Cupra 280/300","years":"2014-2020","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"vRS","make":"Škoda","model":"Octavia vRS","years":"2013-2020","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"ST","make":"Ford","model":"Fiesta ST (MK8)","years":"2018-","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"205/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Hot hatch","make":"Ford","model":"Focus RS MK3","years":"2016-2018","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"ST","make":"Ford","model":"Focus ST (MK3)","years":"2012-2018","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"N","make":"Hyundai","model":"i20 N","years":"2020-","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/45 R17","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"N","make":"Hyundai","model":"i30 N","years":"2017-","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"Type R","make":"Honda","model":"Civic Type R FK2","years":"2015-2017","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Type R","make":"Honda","model":"Civic Type R FK8","years":"2017-2021","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"GR","make":"Toyota","model":"GR Yaris","years":"2020-","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Coupé","make":"Toyota","model":"GT86 / GR86","years":"2012-","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20","note":"RWD léger, 225 très sain."}},
+    { "segment":"Coupé","make":"Subaru","model":"BRZ","years":"2012-","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"Hot Hatch","make":"Mini","model":"Cooper S (F56)","years":"2014-","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"205/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"Hot Hatch","make":"Mini","model":"JCW (F56)","years":"2015-","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+
+    
+    { "segment":"BMW Performance","make":"BMW","model":"M135i (F20)","years":"2012-2016","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"BMW Performance","make":"BMW","model":"M140i (F20 LCI)","years":"2016-2019","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"BMW","make":"BMW","model":"125i (F20)","years":"2011-2016","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"BMW","make":"BMW","model":"120i/118i (F20)","years":"2011-2019","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/40 R18","brand":"NANKANG","model":"NS-20"}},
+
+    { "segment":"BMW Berline","make":"BMW","model":"Série 3 (F30)","years":"2012-2018","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25"}},
+    { "segment":"BMW Berline","make":"BMW","model":"Série 3 (G20)","years":"2019-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25"}},
+    { "segment":"BMW Coupé","make":"BMW","model":"M2 (F87)","years":"2016-2020","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"235/40 R18","brand":"NANKANG","model":"NS-20","note":"Freins OK en 18\"; 235 pour assise RWD."}},
+
+   
+    { "segment":"SUV","make":"BMW","model":"X1","years":"2016-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25","note":"SUV → surface d’appui & stabilité."}},
+    { "segment":"SUV","make":"Renault","model":"Captur","years":"2013-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25"}},
+    { "segment":"SUV","make":"Peugeot","model":"2008","years":"2013-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25"}},
+    { "segment":"SUV","make":"Peugeot","model":"3008","years":"2016-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25"}},
+    { "segment":"SUV","make":"Nissan","model":"Qashqai","years":"2014-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25"}},
+    { "segment":"SUV","make":"Volkswagen","model":"Tiguan","years":"2016-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25"}},
+    { "segment":"SUV","make":"Audi","model":"Q3","years":"2011-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25"}},
+    { "segment":"SUV","make":"Cupra","model":"Formentor","years":"2020-","setup":{"ring":"DTS66 (230x660)","wheel_in":19,"tire":"235/40 R19","brand":"NANKANG","model":"NS-25","note":"Look/perf → 19\" OK."}},
+
+   
+    { "segment":"EV Compacte","make":"Renault","model":"ZOE","years":"2012-2024","setup":{"ring":"DTS56 (180x560)","wheel_in":16,"tire":"205/50 R16","brand":"NANKANG","model":"AS-1","note":"EV compacte → agilité & fun formation."}},
+    { "segment":"EV","make":"Peugeot","model":"e-208","years":"2020-","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/45 R17","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"EV Compacte","make":"Renault","model":"Mégane E-Tech","years":"2022-","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/45 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"EV","make":"Volkswagen","model":"ID.3","years":"2020-","setup":{"ring":"DTS60 (200x600)","wheel_in":18,"tire":"225/45 R18","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"EV","make":"Opel","model":"Corsa-e","years":"2020-","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"205/45 R17","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"EV","make":"Nissan","model":"Leaf (ZE1)","years":"2018-","setup":{"ring":"DTS60 (200x600)","wheel_in":17,"tire":"215/50 R17","brand":"NANKANG","model":"NS-20"}},
+    { "segment":"EV SUV","make":"BMW","model":"iX1 eDrive20","years":"2023-","setup":{"ring":"DTS66 (230x660)","wheel_in":19,"tire":"235/40 R19","brand":"NANKANG","model":"NS-25","note":"19\" validé par toi."}},
+    { "segment":"EV","make":"Tesla","model":"Model 3","years":"2019-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25","note":"Berline EV lourde → DTS66."}},
+    { "segment":"EV SUV","make":"Tesla","model":"Model Y","years":"2021-","setup":{"ring":"DTS66 (230x660)","wheel_in":19,"tire":"235/45 R19","brand":"NANKANG","model":"NS-25"}},
+    { "segment":"EV","make":"MG","model":"MG4","years":"2022-","setup":{"ring":"DTS66 (230x660)","wheel_in":18,"tire":"235/45 R18","brand":"NANKANG","model":"NS-25"}}
+  ]
+}
+
